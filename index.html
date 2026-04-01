@@ -1,1 +1,36 @@
-testing
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>One Page Video</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main aria-label="Video" id="main-screen">
+    <div class="loader" aria-label="Loading Schabel"></div>
+  </main>
+
+  <section class="prank-screen" id="prank-screen" aria-label="April Fools">
+    <h1>APRIL FOOLS!</h1>
+    <div class="frame-wrap">
+      <video id="prank-video" playsinline aria-label="Rick Astley encore">
+        <source src="https://upload.wikimedia.org/wikipedia/commons/8/89/Rick_Astley_-_Never_Gonna_Give_You_Up_-_Festival_de_Vi%C3%B1a_del_Mar_2016_HD.webm" type="video/webm" />
+        Sorry, your browser can't play this video.
+      </video>
+    </div>
+    <div class="return-wrap">
+      <div class="big-arrow">⬇</div>
+      <button class="return-btn" id="return-btn">Return to Safety</button>
+      <div class="big-arrow">⬇</div>
+    </div>
+  </section>
+
+  <button class="surprise-btn" id="surprise-btn">Do NOT click</button>
+  <div class="arrow" id="arrow">⬇</div>
+
+  <div class="confetti-container" id="confetti"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
